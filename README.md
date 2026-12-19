@@ -2,9 +2,9 @@
 
 # Hey, I'm Shourya Sonu 👋
 
-### Full-Stack Mobile Engineer · Flutter · iOS · Backend · AI. 
+### Flutter & Native Mobile Developer · iOS · Android · Full-Stack TypeScript
 
-**I build production mobile products, backend systems, and developer tools** — mostly with Flutter, Swift, React, Node.js, and PostgreSQL.
+**I build and fix Flutter apps, including the native iOS and Android parts.** When a project needs a web app or backend, I build that too, with React, Node.js, and PostgreSQL.
 
 I care about shipping things that work in the real world: offline-first systems, reliable sync, lean interfaces, and infrastructure that doesn't fall apart in production.
 
@@ -40,13 +40,11 @@ I care about shipping things that work in the real world: offline-first systems,
     <th>20+</th>
     <th>3+ yrs</th>
     <th>1,000+</th>
-    <th>100%</th>
   </tr>
   <tr>
     <td>Apps shipped</td>
     <td>Production experience</td>
     <td>Devs using my Flutter package</td>
-    <td>Offline-first sync</td>
   </tr>
 </table>
 
@@ -54,7 +52,22 @@ I care about shipping things that work in the real world: offline-first systems,
 
 ---
 
-## What I Build
+## Work With Me
+
+I take on small, well-defined freelance projects:
+
+| Service | Related work |
+| :--- | :--- |
+| **Flutter fixes:** bugs, crashes, and version upgrades | [universal_file_viewer](https://pub.dev/packages/universal_file_viewer) |
+| **Native features:** plugins, platform channels, and SwiftUI | [dynamic_icon_changer](https://github.com/shonu72/dynamic_icon_changer), [HabitLoop](https://github.com/shonu72/HabitLoop) |
+| **Offline-first apps:** local storage, sync, and conflict handling | [InspectSync](https://github.com/shonu72/InspectSync-Offline-First) |
+| **Web apps and backends:** dashboards, APIs, and admin panels | Enterprise quality-management platform (below), [Paari.online](https://paari.online) |
+
+**[Email me about your project →](mailto:sonu.shour77@gmail.com?subject=Project%20enquiry)** Include what the app does, what's going wrong or missing, and your deadline.
+
+---
+
+## Tech I Use
 
 <table>
   <tr>
@@ -81,6 +94,7 @@ I care about shipping things that work in the real world: offline-first systems,
     <td><strong>Backend</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
       <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
       <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
@@ -111,6 +125,14 @@ Turn a job description into a tailored resume in under 15 seconds. Built with Go
 `Next.js` `NestJS` `Gemini AI` `LaTeX` `PostgreSQL`
 
 [Launch ↗](https://paari.online) · [Case study →](https://shouryasonu.me/projects/paari-job-hunt)
+
+---
+
+### Enterprise Quality-Management Platform (client work, private)
+
+Full-stack web platform running in production for an enterprise client, with a React dashboard, a typed REST API, and single sign-on.
+
+`React` `TypeScript` `Node.js` `Express` `PostgreSQL` `Docker`
 
 ---
 
@@ -161,7 +183,7 @@ I enjoy building tools that other developers can actually use.
 
 * **Building** production mobile & full-stack products, including [Paari.online](https://paari.online)
 * **Exploring** AI infrastructure, distributed system design, native iOS
-* **Open to** full-stack engineering roles, mobile architecture, production AI systems
+* **Open to** freelance Flutter and iOS projects, and mobile engineering roles
 
 ---
 
